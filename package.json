@@ -1,0 +1,20 @@
+{
+  "name": "playwright-ts-e2e-showcase",
+  "version": "1.0.0",
+  "description": "End-to-end test suite for saucedemo.com built with Playwright and TypeScript",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Zoran Dimitrievski",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
